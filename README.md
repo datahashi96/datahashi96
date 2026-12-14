@@ -2,9 +2,11 @@
 
 Optometrist moving into data engineering, focused on eye care and health data.
 
-**Currently**
-- Building an eye-care workforce analysis of Australia's 31 PHNs (SQL Server, Power BI)
-- Starting the Data Engineering Zoomcamp in January 2027 (BigQuery, dbt, Docker)
+**Recent*
+- Eye care workforce analysis: SQL Server pipeline + Power BI Dashboard
+
+ **Next*
+- Learning Python --> DataTalks.Club Data Engineering Zoomcamp (Jan 2027)
 
 **Skills:** SQL · Power BI · Python (learning) · Git
 
